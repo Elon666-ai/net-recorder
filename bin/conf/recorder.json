@@ -1,0 +1,12 @@
+{
+    "HttpPort": 8080,
+    "InputStreamList": [
+        "rtmp://play.example.com/live/stream"
+    ],
+    "OutputStreamer": {
+        "RtmpServer": "rtmp://localhost:1935"
+    },
+    "Storage":{
+        "OutputBucket": "s3://net-storeage"
+    }
+}
